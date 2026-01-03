@@ -1,0 +1,9 @@
+const express = require('express');
+const router = express.Router();
+
+// Placeholder routes - will be implemented in next steps
+router.get('/', (req, res) => {
+  res.json({ message: 'Lessons route - coming soon!' });
+});
+
+module.exports = router;
